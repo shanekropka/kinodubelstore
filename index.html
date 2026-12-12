@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KINO DUBEL — strona z 2003</title>
+<style>
+:root{--bordo:#6B0F1A;--bordo2:#4A0A12;--czarny:#141414;--kosc:#F5F0E6;--kosc2:#EDE6D6;--bialy:#FFFBF2;--zolty:#F5C518}
+*{box-sizing:border-box}body{margin:0;background:#2b0a0e url('');font-family:Verdana,Arial,sans-serif;font-size:12px;color:#171717}
+.mono{font-family:"Courier New",monospace;letter-spacing:1px}
+.wrap{max-width:980px;margin:14px auto;background:var(--kosc);border:3px solid #000;box-shadow:8px 8px 0 #000}
+.top{background:var(--czarny);color:#fff;display:flex;justify-content:space-between;padding:6px 10px;font-family:"Courier New",monospace;font-size:11px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;background:var(--kosc);border-bottom:3px solid var(--bordo)}
+h1{margin:0;font-family:Arial Black,Arial,sans-serif;font-size:44px;color:var(--bordo);letter-spacing:-1px;line-height:.9}h1 span{color:#111}
+.badge{background:var(--zolty);border:2px solid #000;padding:3px 7px;font-family:"Courier New",monospace;font-weight:700;transform:rotate(2deg);display:inline-block}
+nav{background:var(--czarny);display:flex;flex-wrap:wrap;gap:4px;padding:6px}nav button{background:var(--bordo);color:#fff;border:2px outset #fff;padding:8px 12px;font-weight:700;cursor:pointer;font-family:Verdana}nav button.active{background:var(--zolty);color:#000}
+.crumb{padding:7px 12px;font-family:"Courier New",monospace;border-bottom:1px solid #999;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.grid{display:grid;grid-template-columns:170px 1fr 190px;gap:0}.col{padding:12px;border-right:1px solid #999}.col:last-child{border-right:0}
+.box{border:1px solid #000;background:var(--bialy);margin-bottom:12px}.box h3{margin:0;background:var(--bordo);color:#fff;padding:7px 9px;font-size:12px}.box .in{padding:10px}
+table{width:100%;border-collapse:collapse}td,th{border:1px solid #999;padding:7px;text-align:left}th{background:var(--bordo2);color:#fff}
+.btn{background:#141414;color:#fff;border:2px outset #ccc;padding:7px 12px;cursor:pointer;font-weight:700}.btn2{background:var(--bordo);color:#fff;border:2px outset #fff;padding:7px 12px;cursor:pointer;font-weight:700}
+input{width:100%;padding:8px;border:2px inset #999;margin:5px 0;background:#fff}
+.blink{animation:blink 1s steps(2) infinite;color:var(--bordo);font-weight:900}.neon{color:#ffe600;text-shadow:0 0 6px #ff0,0 0 12px #f00;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.marquee{background:var(--zolty);border-top:2px solid #000;border-bottom:2px solid #000;overflow:hidden;white-space:nowrap;padding:6px}.marquee span{display:inline-block;animation:mq 18s linear infinite}@keyframes mq{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+.count{display:flex;gap:8px;flex-wrap:wrap}.cd{background:#111;color:#fff;padding:12px;text-align:center;min-width:78px;border:3px outset #777}.cd b{font-size:26px;display:block;font-family:"Courier New",monospace}
+.lights{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.bulb{width:16px;height:16px;border-radius:50%;background:#ff0;border:2px solid #000;animation:blink .8s infinite}.bulb:nth-child(2n){background:#f00;animation-delay:.2s}.bulb:nth-child(3n){background:#0f0;animation-delay:.4s}
+#game{border:3px solid #000;background:#111;color:#0f0;padding:12px}.game-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.seat{width:38px;height:38px;background:#333;border:2px solid #666;cursor:pointer;text-align:center;line-height:34px;color:#fff}.seat.on{background:var(--zolty);color:#000}.seat.hit{background:#f00}
+footer{background:#111;color:#ccc;padding:12px;font-family:"Courier New",monospace;font-size:11px;text-align:center}
+@media(max-width:820px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+</style></head>
+<body><div class="wrap">
+<div class="top"><span>KINO DUBEL • EST. 2003 • BIELSKO-BIAŁA</span><span class="mono">WIDZ NR: <b id="vis">001337</b> • <span id="clock">--:--</span></span></div>
+<header><div><h1>KINO<br><span>DUBEL</span></h1><p style="margin:8px 0 0"><b>Drop merchu albumu, który wygląda jak strona kina z 2003.</b><br>Repertuar = merch. Bilet = zamówienie.</p><div class="lights"><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><span class="badge">★ PREMIERA ★</span> <span class="blink">● NA ŻYWO</span></div></div>
+<div style="text-align:right"><span class="badge">NOWOŚĆ!</span><p class="mono" style="font-size:11px">NAJLEPIEJ OGLĄDAĆ<br>W 1024x768 • IE 6.0<br>STRONA W NOTATNIKU</p><button class="btn2" onclick="show('repertuar')">ZOBACZ REPERTUAR >></button></div></header>
+<nav id="nav"></nav>
+<div class="crumb"><span id="crumb">Jesteś tutaj: Home &gt; ...</span><span>Szukaj: <input id="q" style="width:130px;display:inline" placeholder="np. winyl"> <button class="btn" onclick="search()">Szukaj >></button></span></div>
+<div class="marquee"><span>★ TERAZ GRAMY: KINO DUBEL ★ MERCH ★ ALBUM ★ DO KWIETNIA 2027 ZOSTAŁO CORAZ MNIEJ ★ ZAPISZ SIĘ DO NEWSLETTERA ★ NIE PRZEWIJAJ ★</span></div>
+<div class="grid"><aside class="col">
+<div class="box"><h3>REPERTUAR DZIŚ</h3><div class="in mono" style="font-size:11px">19:00 — SALA 01<br>Album CD<br>---<br>20:30 — SALA 02<br>Winyl<br>---<br>22:00 — SALA 03<br>Bluza</div></div>
+<div class="box"><h3>KALENDARZ</h3><div class="in"><table><tr><th>Pn</th><th>Wt</th><th>Śr</th></tr><tr><td>14</td><td>15</td><td style="background:var(--zolty)"><b>16</b></td></tr></table><p class="mono" style="font-size:11px">PREMIERA: KWIECIEŃ 2027</p></div></div>
+<div class="box"><h3>ODLICZANIE DO ALBUMU</h3><div class="in"><div class="count"><div class="cd"><b id="d">--</b>DNI</div><div class="cd"><b id="h">--</b>GODZ</div><div class="cd"><b id="m">--</b>MIN</div><div class="cd"><b id="s">--</b>SEK</div></div><p class="mono" style="font-size:11px">DO: 01.04.2027, 00:00</p></div></div>
+</aside>
+<main class="col" id="main"></main>
+<aside class="col">
+<div class="box"><h3>LOGIN</h3><div class="in"><input id="login" placeholder="login"><input id="pass" type="password" placeholder="hasło"><button class="btn" onclick="alert('Witaj w Kinie! (demo)')">ZALOGUJ >></button><p class="mono" style="font-size:11px"><a href="#" onclick="return false">Zapomniałeś hasła?</a><br><a href="#" onclick="return false">Załóż konto</a></p></div></div>
+<div class="box"><h3>KOSZYK (<span id="cartN">0</span>)</h3><div class="in"><div id="cart">Pusto. Wybierz seans.</div><p><b>Razem: <span id="total">0 zł</span></b></p><button class="btn2" onclick="alert('Dzięki! To demo — podłącz płatności jak będziesz gotowy.')">KUP >></button></div></div>
+<div class="box"><h3>REKLAMA</h3><div class="in"><p><b>ZDROWE ODŻYWIJANIE</b><br>Jedz jak na premierze.</p><hr><p><b>POMOC SPECJALISTYCZNA</b><br>Nie musisz iść sam. Porozmawiaj.</p><hr><p><b>CZY PICIE MATCHY WYDŁUŻA ZDROWIE?</b><br>Sprawdź, co mówi nauka.</p></div></div>
+</aside></div>
+<div style="padding:12px;border-top:2px solid #000;background:var(--kosc2)"><h2 style="margin:0 0 6px">★ MINI GRA: ZŁAP MIEJSCE W KINIE ★</h2><p class="mono">Klikaj świecące się fotele zanim zgasną. Złap 10, a dostaniesz kod: <b>DUBEL10</b> (-10% na merch).</p><div id="game"><div class="game-row"><span>Wynik: <b id="score">0</b> / 10</span><button class="btn" onclick="startGame()">START GRY</button><span id="gmsg"></span></div><div id="seats" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"></div></div></div>
+<footer>© 2003-2026 KINO DUBEL | Kontakt | Regulamin | Mapa strony | <span class="neon">KINO DUBEL</span><br>EDYTUJ TEN PLIK: otwórz index.html w Notatniku / VS Code i zmień tekst, ceny, kolory. Instrukcja w README.md</footer>
+</div>
+<script>
+const pages=['home','repertuar','faq','kontakt'];let cart=[],score=0,timer=null;
+const products=[{n:'Album KINO DUBEL — CD + Bilet',sala:'SALA 01 // 19:00',c:59},{n:'Winyl KINO DUBEL — Edycja Limitowana',sala:'SALA 02 // 20:30',c:129},{n:'Koszulka — Sala 1',sala:'SALA 01 // 21:00',c:119},{n:'Bluza — Sala 2',sala:'SALA 02 // 21:30',c:219},{n:'Plakat Kinowy A2',sala:'SALA 03 // 22:00',c:49},{n:'Bilet Kolekcjonerski + Smycz',sala:'SALA 03 // 22:30',c:39}];
+document.getElementById('nav').innerHTML=pages.map(p=>`<button onclick="show('${p}')" id="b-${p}">${p.toUpperCase()}</button>`).join('')+`<button onclick="show('repertuar')">KOSZYK (<span id="navCart">0</span>)</button>`;
+function show(p){document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));let b=document.getElementById('b-'+p);if(b)b.classList.add('active');document.getElementById('crumb').textContent='Jesteś tutaj: Home > '+p;
+let el=document.getElementById('main');
+if(p=='home')el.innerHTML=`<h2 style="font-family:Arial Black;font-size:28px;color:var(--bordo);margin:0">KINO DUBEL — SEANS, KTÓREGO NIE DA SIĘ PRZEWINĄĆ</h2><p>Album, który wygląda jak kino. Repertuar to merch. Bilet to zamówienie. Wybierz salę, usiądź, nie przewijaj.</p><div class="box"><h3>DZIŚ W KINIE</h3><div class="in"><table><tr><th>GODZINA</th><th>SALA</th><th>TYTUŁ</th><th>CENA</th><th></th></tr>${products.slice(0,3).map((x,i)=>`<tr><td>${x.sala.split('//')[1]}</td><td>${x.sala.split('//')[0]}</td><td><b>${x.n}</b></td><td>${x.c} zł</td><td><button class="btn" onclick="add(${i})">KUP >></button></td></tr>`).join('')}</table></div></div><div class="box" style="background:var(--bordo);color:#fff"><h3 style="background:#111">NEWSLETTER KINA — ZAPISZ SIĘ</h3><div class="in"><p>Pierwszy seans w Twojej skrzynce. Bez spamu, jak w 2003.</p><input id="nl" placeholder="twój@email.pl"><button class="btn" style="background:var(--zolty);color:#000" onclick="sub()">ZAPISZ MNIE >></button><p id="nlmsg" class="mono"></p><p class="mono">Zapisanych: <b>1 337</b></p></div></div><div class="box"><h3>KSIĘGA GOŚCI</h3><div class="in"><p><b>Michał R.</b> — „nigdy nie czułem się lepiej.” ★★★★★</p><p><b>Kasia K.</b> — „najlepszy seans od lat.” ★★★★★</p></div></div>`;
+if(p=='repertuar')el.innerHTML=`<h2>REPERTUAR = MERCH</h2><table><tr><th>GODZINA</th><th>SALA</th><th>TYTUŁ</th><th>CENA</th><th></th></tr>${products.map((x,i)=>`<tr><td>${x.sala.split('//')[1]}</td><td>${x.sala.split('//')[0]}</td><td><b>${x.n}</b></td><td>${x.c} zł</td><td><button class="btn" onclick="add(${i})">KUP >></button></td></tr>`).join('')}</table><p class="mono">KOD Z GRY: DUBEL10 = -10%</p>`;
+if(p=='faq')el.innerHTML=`<h2>FAQ</h2><p><b>1. Kiedy wysyłka?</b><br>Po premierze w kwietniu 2027, w kolejności zamówień.</p><p><b>2. Czy to limitowane?</b><br>Tak. Jak miejsca w kinie — jak się skończą, to się skończą.</p><p><b>3. Czy mogę zwrócić bilet?</b><br>Tak, w 14 dni, jak w kinie — ale po co?</p>`;
+if(p=='kontakt')el.innerHTML=`<h2>KONTAKT</h2><p class="mono">KINO DUBEL<br>ul. Wejście od podwórza, piętro<br>Kasa: codziennie 8:00–16:00</p><input placeholder="imię"><input placeholder="email"><input placeholder="wiadomość"><button class="btn" onclick="alert('Wysłane! Dzięki.')">WYŚLIJ >></button>`;
+}
+function add(i){cart.push(products[i]);let t=cart.reduce((a,b)=>a+b.c,0);document.getElementById('cartN').textContent=cart.length;document.getElementById('navCart').textContent=cart.length;document.getElementById('total').textContent=t+' zł';document.getElementById('cart').innerHTML=cart.map(c=>c.n+' — '+c.c+' zł<br>').join('');alert('Dodano: '+products[i].n)}
+function sub(){let v=document.getElementById('nl').value;document.getElementById('nlmsg').textContent=v?'Dzięki. Jesteś na liście. Pierwszy seans w Twojej skrzynce.':'Wpisz email :)';}
+function search(){let q=document.getElementById('q').value.toLowerCase();let f=products.filter(p=>p.n.toLowerCase().includes(q));alert(f.length?('Znalazłem: '+f.map(x=>x.n).join(', ')):'Nic nie znalazłem. Spróbuj: winyl, bluza, plakat')}
+function startGame(){score=0;document.getElementById('score').textContent=0;document.getElementById('gmsg').textContent='Klikaj żółte fotele!';let seats=document.getElementById('seats');seats.innerHTML='';for(let i=0;i<12;i++){let d=document.createElement('div');d.className='seat';d.textContent='◉';d.onclick=()=>{if(d.classList.contains('on')){score++;document.getElementById('score').textContent=score;d.classList.remove('on');d.classList.add('hit');if(score>=10){document.getElementById('gmsg').textContent='WYGRANA! Twój kod: DUBEL10';clearInterval(timer);}}};seats.appendChild(d);}clearInterval(timer);timer=setInterval(()=>{let all=[...document.querySelectorAll('.seat')];all.forEach(s=>s.classList.remove('on'));let r=all[Math.floor(Math.random()*all.length)];if(r)r.classList.add('on');},700)}
+const target=new Date('2027-04-01T00:00:00');
+function tick(){let now=new Date(),diff=target-now;if(diff<0)diff=0;let d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);document.getElementById('d').textContent=d;document.getElementById('h').textContent=h;document.getElementById('m').textContent=m;document.getElementById('s').textContent=s;let dt=new Date();document.getElementById('clock').textContent=String(dt.getHours()).padStart(2,'0')+':'+String(dt.getMinutes()).padStart(2,'0');}
+setInterval(tick,1000);tick();show('home');
+</script></body></html>
